@@ -1,5 +1,9 @@
 [
     {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-resets-reddit-stock-183300519.html",
+        "title": "Wall Street resets Reddit stock target despite 53% sales jump"
+    },
+    {
         "url": "https://finance.yahoo.com/markets/stocks/articles/reddit-rddt-stock-looks-reasonable-200907074.html",
         "title": "Reddit (RDDT) Stock Looks Reasonable As Shares Fell 61% This Year"
     },
@@ -30,9 +34,5 @@
     {
         "url": "https://finance.yahoo.com/markets/stocks/articles/buy-reddit-stock-free-cash-195103194.html",
         "title": "Should You Buy Reddit Stock For Its Free Cash?"
-    },
-    {
-        "url": "https://finance.yahoo.com/markets/stocks/articles/could-reddit-rddt-stock-2x-111106799.html",
-        "title": "Could Reddit (RDDT) Stock 2x From Here?"
     }
 ]
